@@ -151,20 +151,20 @@ where:
 | school-districts | edfacts | assessments | special-populations | year, grade_edfacts | 2009–2018, 2020 |
 | school-districts | edfacts | grad-rates | NA | year | 2010–2019 |
 | school-districts | saipe | NA | NA | year | 1995, 1997, 1999–2024 |
-| schools | ccd | directory | NA | year | 1986–2024 |
-| schools | ccd | enrollment | NA | year, grade | 1986–2024 |
-| schools | ccd | enrollment | race | year, grade | 1986–2024 |
-| schools | ccd | enrollment | race, sex | year, grade | 1986–2024 |
-| schools | ccd | enrollment | sex | year, grade | 1986–2024 |
-| schools | crdc | algebra1 | disability, sex | year | 2011, 2013, 2015, 2017, 2020, 2021 |
-| schools | crdc | algebra1 | lep, sex | year | 2011, 2013, 2015, 2017, 2020, 2021 |
-| schools | crdc | algebra1 | race, sex | year | 2011, 2013, 2015, 2017, 2020, 2021 |
+| schools | ccd | directory | NA | year | 1986–2025 |
+| schools | ccd | enrollment | NA | year, grade | 1986–2025 |
+| schools | ccd | enrollment | race | year, grade | 1986–2025 |
+| schools | ccd | enrollment | race, sex | year, grade | 1986–2025 |
+| schools | ccd | enrollment | sex | year, grade | 1986–2025 |
+| schools | crdc | algebra1 | disability, sex | year | 2011, 2013, 2015, 2017, 2020, 2021, 2023 |
+| schools | crdc | algebra1 | lep, sex | year | 2011, 2013, 2015, 2017, 2020, 2021, 2023 |
+| schools | crdc | algebra1 | race, sex | year | 2011, 2013, 2015, 2017, 2020, 2021, 2023 |
 | schools | crdc | ap-exams | disability, sex | year | 2011, 2013, 2015, 2017 |
 | schools | crdc | ap-exams | lep, sex | year | 2011, 2013, 2015, 2017 |
 | schools | crdc | ap-exams | race, sex | year | 2011, 2013, 2015, 2017 |
-| schools | crdc | ap-ib-enrollment | disability, sex | year | 2011, 2013, 2015, 2017, 2020, 2021 |
-| schools | crdc | ap-ib-enrollment | lep, sex | year | 2011, 2013, 2015, 2017, 2020, 2021 |
-| schools | crdc | ap-ib-enrollment | race, sex | year | 2011, 2013, 2015, 2017, 2020, 2021 |
+| schools | crdc | ap-ib-enrollment | disability, sex | year | 2011, 2013, 2015, 2017, 2020, 2021, 2023 |
+| schools | crdc | ap-ib-enrollment | lep, sex | year | 2011, 2013, 2015, 2017, 2020, 2021, 2023 |
+| schools | crdc | ap-ib-enrollment | race, sex | year | 2011, 2013, 2015, 2017, 2020, 2021, 2023 |
 | schools | crdc | chronic-absenteeism | disability, sex | year | 2013, 2015, 2017, 2020, 2021, 2022 |
 | schools | crdc | chronic-absenteeism | lep, sex | year | 2013, 2015, 2017, 2020, 2021, 2022 |
 | schools | crdc | chronic-absenteeism | race, sex | year | 2013, 2015, 2017, 2020, 2021, 2022 |
@@ -186,11 +186,11 @@ where:
 | schools | crdc | harassment-or-bullying | lep, sex | year | 2011, 2013, 2015, 2017, 2020, 2021 |
 | schools | crdc | harassment-or-bullying | race, sex | year | 2011, 2013, 2015, 2017, 2020, 2021 |
 | schools | crdc | internet-access | NA | year | 2020, 2021 |
-| schools | crdc | math-and-science | disability, sex | year | 2011, 2013, 2015, 2017, 2020, 2021 |
-| schools | crdc | math-and-science | lep, sex | year | 2011, 2013, 2015, 2017, 2020, 2021 |
-| schools | crdc | math-and-science | race, sex | year | 2011, 2013, 2015, 2017, 2020, 2021 |
+| schools | crdc | math-and-science | disability, sex | year | 2011, 2013, 2015, 2017, 2020, 2021, 2023 |
+| schools | crdc | math-and-science | lep, sex | year | 2011, 2013, 2015, 2017, 2020, 2021, 2023 |
+| schools | crdc | math-and-science | race, sex | year | 2011, 2013, 2015, 2017, 2020, 2021, 2023 |
 | schools | crdc | offenses | NA | year | 2015, 2017, 2020, 2021 |
-| schools | crdc | offerings | NA | year | 2011, 2013, 2015, 2017, 2020, 2021 |
+| schools | crdc | offerings | NA | year | 2011, 2013, 2015, 2017, 2020, 2021, 2023 |
 | schools | crdc | restraint-and-seclusion | disability, lep, sex | year | 2011, 2013, 2015, 2017, 2020, 2021 |
 | schools | crdc | restraint-and-seclusion | disability, race, sex | year | 2011, 2013, 2015, 2017, 2020, 2021 |
 | schools | crdc | restraint-and-seclusion | disability, sex | year | 2011, 2013, 2015, 2017, 2020, 2021 |
@@ -264,10 +264,10 @@ Let’s build up some examples, from the following set of endpoints.
 
 | Level | Source | Topic | Subtopic | Main Filters | Years Available |
 |:---|:---|:---|:---|:---|:---|
-| schools | ccd | enrollment | NA | year, grade | 1986–2024 |
-| schools | ccd | enrollment | race | year, grade | 1986–2024 |
-| schools | ccd | enrollment | race, sex | year, grade | 1986–2024 |
-| schools | ccd | enrollment | sex | year, grade | 1986–2024 |
+| schools | ccd | enrollment | NA | year, grade | 1986–2025 |
+| schools | ccd | enrollment | race | year, grade | 1986–2025 |
+| schools | ccd | enrollment | race, sex | year, grade | 1986–2025 |
+| schools | ccd | enrollment | sex | year, grade | 1986–2025 |
 | schools | crdc | enrollment | disability, sex | year | 2011, 2013, 2015, 2017, 2020, 2021 |
 | schools | crdc | enrollment | lep, sex | year | 2011, 2013, 2015, 2017, 2020, 2021 |
 | schools | crdc | enrollment | race, sex | year | 2011, 2013, 2015, 2017, 2020, 2021 |
